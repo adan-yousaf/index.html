@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header / Navigation -->
+    <header>
+        <nav>
+            <h2 class="logo">My Portfolio</h2>
+
+            <ul id="navLinks">
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <button id="themeToggle">Dark Mode</button>
+        </nav>
+    </header>
+
+    <!-- About Section -->
+    <section id="about">
+        <div class="about-container">
+            <img src="images/profile.jpg" alt="Profile Image">
+            <div>
+                <h1>About Me</h1>
+                <p>
+                    Hello! I am a web developer passionate about modern web technologies, 
+                    responsive UI, and interactive user experiences.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills">
+        <h1>Skills</h1>
+        <div class="skills-container">
+            <span>HTML5</span>
+            <span>CSS3</span>
+            <span>JavaScript</span>
+            <span>Bootstrap</span>
+            <span>Responsive Design</span>
+            <span>Git & GitHub</span>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects">
+        <h1>Projects</h1>
+
+        <div class="project-grid">
+
+            <div class="card">
+                <h3>Project 1</h3>
+                <p>A responsive landing page built with HTML, CSS, and JS.</p>
+                <a href="#">View Project</a>
+            </div>
+
+            <div class="card">
+                <h3>Project 2</h3>
+                <p>Interactive JavaScript app with dynamic UI updates.</p>
+                <a href="#">View Project</a>
+            </div>
+
+            <div class="card">
+                <h3>Project 3</h3>
+                <p>Portfolio website using modern animations & transitions.</p>
+                <a href="#">View Project</a>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <h1>Contact Me</h1>
+        <form>
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+            <textarea placeholder="Message"></textarea>
+            <button type="submit">Send</button>
+        </form>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
